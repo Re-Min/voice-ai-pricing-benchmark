@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "callagentbench-mcp-pack/v1.0",
+  "source": "https://callagentbench.com/en/mcp",
+  "blueprintsHub": "https://callagentbench.com/en/blueprints",
+  "protocolVersion": "2025-06-18",
+  "license": "CC-BY-4.0",
+  "clients": {
+    "claudeDesktop": {
+      "mcpServers": {
+        "callagentbench": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "mcp-remote",
+            "https://callagentbench.com/api/mcp"
+          ]
+        }
+      }
+    },
+    "cursor": {
+      "mcpServers": {
+        "callagentbench": {
+          "url": "https://callagentbench.com/api/mcp"
+        }
+      }
+    }
+  },
+  "auditPrompts": [
+    {
+      "id": "us_dental_hipaa_300",
+      "label": "US Dental Clinic (300 calls/mo · HIPAA BAA + Open Dental)",
+      "prompt": "Use CallAgentBench MCP tool estimate_voice_ai_cost with monthlyCalls=300, avgCallMinutes=2.5, compliance=\"HIPAA_BAA\", integration=\"open-dental\". Separate self-serve BAA plans from Enterprise-only BAA plans and list exact monthly bills."
+    },
+    {
+      "id": "japan_inbound_tourism_300",
+      "label": "Japan Hotel / Clinic (300 calls/mo · JPY + Multilingual Comparison)",
+      "prompt": "Call estimate_voice_ai_cost with region=\"jp\", monthlyCalls=300, avgCallMinutes=2.5, then compare_voice_ai_vendors for \"ivry\" vs \"line-works-aicall\" and contrast against ElevenAgents for 90+ inbound languages."
+    },
+    {
+      "id": "dach_dsgvo_concurrency_600",
+      "label": "DACH / EU Business (600 calls/mo · DSGVO + 2-Line Concurrency)",
+      "prompt": "Call find_compliant_voice_ai with compliance=\"DSGVO_GDPR\", then compare_voice_ai_vendors for \"fonio-ai\" vs \"ionos-ai-telefonassistent\" and \"famulor\" vs \"fonio-ai\" at 600 calls/month."
+    },
+    {
+      "id": "german_stgb_203_guardrail",
+      "label": "German Doctor / Law Firm (§ 203 StGB Mandatory Check)",
+      "prompt": "Call find_compliant_voice_ai with compliance=\"STGB_203\". Confirm which audited vendors certify German § 203 StGB secrecy and warn against deploying uncertified SMB bots."
+    }
+  ]
+}

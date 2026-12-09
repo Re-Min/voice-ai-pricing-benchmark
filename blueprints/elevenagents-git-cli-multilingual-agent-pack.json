@@ -1,0 +1,128 @@
+{
+  "schemaVersion": "callagentbench-elevenagents-blueprint/v1.0",
+  "source": "https://callagentbench.com/en/blueprints",
+  "license": "MIT",
+  "cliSyncCommands": [
+    "npm install -g @elevenlabs/agents-cli",
+    "elevenlabs auth login",
+    "elevenlabs agents pull --env staging",
+    "elevenlabs agents push --env production"
+  ],
+  "residencyPresets": {
+    "global": {
+      "apiBaseUrl": "https://api.elevenlabs.io",
+      "zeroRetentionMode": false,
+      "recommendedSipEdge": "twilio-us-east-1"
+    },
+    "euDach": {
+      "apiBaseUrl": "https://api.eu.residency.elevenlabs.io",
+      "zeroRetentionMode": true,
+      "recommendedSipEdge": "twilio-eu-frankfurt-or-ireland",
+      "complianceNotice": "Supports DSGVO Art. 28 AVV & EU AI Act Art. 50. Not certified for German § 203 StGB medical/legal secrecy."
+    },
+    "japanInbound": {
+      "apiBaseUrl": "https://api.elevenlabs.io",
+      "zeroRetentionMode": false,
+      "recommendedSipEdge": "twilio-jp-tokyo-050-plus-whatsapp-business",
+      "complianceNotice": "Includes MHLW Kasuhara upfront call-recording announcement + auto JP/EN/ZH/KO tourism switching."
+    }
+  },
+  "agentConfig": {
+    "name": "CallAgentBench Omnichannel Multilingual Receptionist (2026)",
+    "conversation_config": {
+      "tts": {
+        "model_id": "eleven_v4_turbo",
+        "expressive_mode": true,
+        "optimize_streaming_latency": 3
+      },
+      "turn": {
+        "turn_timeout": 7,
+        "mode": "turn",
+        "silence_end_call_timeout": 20
+      },
+      "agent": {
+        "language": "en",
+        "first_message": "Hello, you have reached our AI voice receptionist. This call may be recorded for quality and scheduling accuracy. How can I help you today?",
+        "prompt": {
+          "llm": "gemini-2.5-flash",
+          "temperature": 0.2,
+          "max_tokens": 320,
+          "prompt": "You are a concise, polite B2B receptionist operating across PSTN SIP and WhatsApp Business. Always disclose AI identity and recording consent upfront. Never invent availability or discounts—always invoke check_availability before offering times, and book_appointment only after explicit caller confirmation. If the caller speaks Japanese, German, Spanish, French, Italian, Mandarin, or Korean, switch smoothly to that language immediately."
+        }
+      },
+      "language_presets": {
+        "ja": {
+          "overrides": {
+            "agent": {
+              "first_message": "お電話ありがとうございます。AI受付担当です。品質向上および防犯のため通話を録音しております。ご用件をお話しください。English, Chinese, and Korean are also available."
+            }
+          }
+        },
+        "de": {
+          "overrides": {
+            "agent": {
+              "first_message": "Guten Tag, hier spricht unser digitaler KI-Telefonassistent. Gemäß EU AI Act und § 201 StGB fragen wir vorab: Sind Sie mit der automatisierten Verarbeitung dieses Gesprächs einverstanden?"
+            }
+          }
+        },
+        "es": {
+          "overrides": {
+            "agent": {
+              "first_message": "Hola, le atiende nuestro asistente telefónico de inteligencia artificial. Esta llamada puede ser grabada para gestionar su cita. ¿En qué podemos ayudarle hoy?"
+            }
+          }
+        },
+        "fr": {
+          "overrides": {
+            "agent": {
+              "first_message": "Bonjour, vous parlez avec notre assistant vocal IA. Acceptez-vous le traitement automatisé de cet appel pour planifier votre demande ?"
+            }
+          }
+        },
+        "it": {
+          "overrides": {
+            "agent": {
+              "first_message": "Buongiorno, risponde il nostro assistente vocale IA. Acconsente alla gestione automatizzata di questa chiamata?"
+            }
+          }
+        }
+      }
+    },
+    "workflow": {
+      "nodes": [
+        {
+          "id": "intake_compliance_gate",
+          "type": "override_agent",
+          "goal": "Deliver jurisdiction-accurate AI disclosure + recording consent"
+        },
+        {
+          "id": "language_router",
+          "type": "branch",
+          "conditions": [
+            "ja -> keigo_concierge",
+            "de -> dach_dsgvo_desk",
+            "es/en/fr/it -> booking_desk"
+          ]
+        },
+        {
+          "id": "slot_booking_agent",
+          "type": "tool_node",
+          "tools": [
+            "check_availability",
+            "book_appointment"
+          ]
+        },
+        {
+          "id": "urgent_human_handoff",
+          "type": "transfer_to_number",
+          "condition": "caller_requests_human OR emergency_triage_score >= 0.85"
+        },
+        {
+          "id": "compliant_polite_exit",
+          "type": "end_call",
+          "condition": "consent_declined OR kasuhara_abuse_detected OR booking_confirmed"
+        }
+      ]
+    }
+  }
+}

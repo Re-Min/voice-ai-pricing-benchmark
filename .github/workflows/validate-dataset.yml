@@ -1,0 +1,26 @@
+name: Validate Dataset & Blueprints
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run zero-dependency dataset, blueprint & media integrity checks
+        run: |
+          node scripts/verify-dataset.mjs
+          node scripts/verify-dataset.mjs --region=US --compliance=HIPAA_BAA
+          node scripts/verify-dataset.mjs --region=DACH
+          node scripts/verify-dataset.mjs --region=JP

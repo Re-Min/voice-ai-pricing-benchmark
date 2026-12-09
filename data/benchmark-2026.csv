@@ -1,0 +1,30 @@
+rank_at_300_calls,slug,name,hq_region,target_geos,billing_model,currency,cost_100_calls_native,cost_300_calls_native,cost_300_calls_usd_equiv,cost_600_calls_native,cost_1000_calls_native,cost_1500_calls_native,cost_3000_calls_native,optimal_tier_300,overage_trap_300,hipaa_baa_policy,compliance,canonical_url
+1,ivry,IVRy,JP,JP,flat_plus_usage,JPY,5230,6730,43.75,8980,11980,15730,26980,Starter (Pure AI + 050 Number),false,,ISMS_ISO27001|APPI_JP,https://callagentbench.com/en/tools/ivry
+2,elevenlabs-agents,ElevenAgents by ElevenLabs,GLOBAL,,per_minute_tier,USD,20,60,60,119.96,199.96,299.96,599.96,"Creator (275 mins, 10 concurrent)",false,enterprise_only,SOC2|DSGVO_GDPR|EU_HOSTING|HIPAA_BAA,https://callagentbench.com/en/tools/elevenlabs-agents
+3,ringover,Ringover,EU_WEST,ES|FR|UK|DE|US,per_call_tier,EUR,57,57,61.56,57,57,57,57,"TALK (3-User Min · Annual, Airo AI incl.)",false,,DSGVO_GDPR|EU_HOSTING,https://callagentbench.com/en/tools/ringover
+4,allo,Allo AI Receptionist,GLOBAL,,per_call_tier,USD,64,64,64,64,64,64,64,Business Seat + AI Receptionist (Annual),false,addon_flat,DSGVO_GDPR|HIPAA_BAA,https://callagentbench.com/en/tools/allo
+5,bland-ai,Bland AI,US,,pay_as_you_go_minute,USD,30,90,90,180,300,450,900,Self-Serve Usage (Est.),false,enterprise_only,SOC2|HIPAA_BAA,https://callagentbench.com/en/tools/bland-ai
+6,retell-ai,Retell AI,US,,pay_as_you_go_minute,USD,35,105,105,210,350,525,1050,Pay-As-You-Go (All-in Est.),false,included,HIPAA_BAA|SOC2|DSGVO_GDPR,https://callagentbench.com/en/tools/retell-ai
+7,fonio-ai,Fonio,EU_DACH,DE|AT|CH,per_minute_tier,EUR,99,99,106.92,174,299,321.5,764,"Solo (1,000 mins, 1 concurrent)",false,,DSGVO_GDPR|AVV_DPA|EU_HOSTING|EU_AI_ACT_READY,https://callagentbench.com/en/tools/fonio-ai
+8,ionos-ai-telefonassistent,IONOS AI Phone Assistant,EU_DACH,DE|AT|CH|ES|UK,per_call_tier,EUR,69,99,106.92,99,99,99,99,All-Flat Advanced (Unbegrenzt),false,,DSGVO_GDPR|AVV_DPA|EU_HOSTING|EU_AI_ACT_READY,https://callagentbench.com/en/tools/ionos-ai-telefonassistent
+9,vapi,Vapi,US,,pay_as_you_go_minute,USD,40,120,120,240,400,600,1200,Developer PAYG (All-in Est.),false,addon_flat,HIPAA_BAA|SOC2,https://callagentbench.com/en/tools/vapi
+10,goodcall,Goodcall,US,,per_unique_caller,USD,79,129,129,129,181,272,314,Growth (500 unique callers),false,,,https://callagentbench.com/en/tools/goodcall
+11,lindy-ai,Lindy AI Phone Receptionist,US,US|CA|UK|AU,flat_plus_usage,USD,49.99,144.99,144.99,199.99,389.99,627.49,1339.99,"Pro (5,000 credits · ~250 phone mins est.)",true,enterprise_only,SOC2|DSGVO_GDPR|HIPAA_BAA,https://callagentbench.com/en/tools/lindy-ai
+12,quo-sona,Quo (OpenPhone) — Sona AI,US,US|CA,per_call_tier,USD,68,145.5,145.5,218,398,623,1298,Starter Seat + Sona Tier 4 (250 calls),false,,SOC2,https://callagentbench.com/en/tools/quo-sona
+13,famulor,Famulor,EU_DACH,DE|AT|CH,pay_as_you_go_minute,EUR,45,135,145.8,270,450,675,1350,EU Pay-As-You-Go (Est.),false,,DSGVO_GDPR|AVV_DPA|EU_HOSTING|EU_AI_ACT_READY,https://callagentbench.com/en/tools/famulor
+14,rosie-ai,Rosie AI,US,,per_minute_tier,USD,49,149,149,224,374,561.5,1124,"Scale (1,000 mins)",false,,,https://callagentbench.com/en/tools/rosie-ai
+15,keragon,Keragon,US,US,flat_plus_usage,USD,149,149,149,149,149,169,229,Clinical Automation + AI Agent,false,included,HIPAA_BAA|SOC2,https://callagentbench.com/en/tools/keragon
+16,phonely,Phonely AI,US,US|CA|UK|AU,per_minute_tier,USD,50,150,150,362.5,612.5,925,1862.5,Pro (750 min),false,enterprise_only,SOC2|DSGVO_GDPR|HIPAA_BAA,https://callagentbench.com/en/tools/phonely
+17,upfirst,Upfirst AI Receptionist,US,US|CA,per_call_tier,USD,69.95,159.95,159.95,299,579,929,1979,Pro (300 calls),false,enterprise_only,HIPAA_BAA,https://callagentbench.com/en/tools/upfirst
+18,synthflow,Synthflow AI,EU_DACH,,pay_as_you_go_minute,USD,60,180,180,360,600,900,1800,Modular Pay-As-You-Go (Mid Est.),false,,DSGVO_GDPR|SOC2,https://callagentbench.com/en/tools/synthflow
+19,aira,AIRA,GLOBAL,,per_minute_tier,USD,62.45,187.45,187.45,374.95,624.95,937.45,1874.95,Starter,true,,,https://callagentbench.com/en/tools/aira
+20,my-ai-front-desk,My AI Front Desk,US,,per_minute_tier,USD,111.5,236.5,236.5,424,674,986.5,1924,Business-in-a-Box (Monthly),true,,,https://callagentbench.com/en/tools/my-ai-front-desk
+21,dialzara,Dialzara,US,,per_minute_tier,USD,112.5,299,299,524,874,1311.5,2624,Business Plus,false,,,https://callagentbench.com/en/tools/dialzara
+22,ebica-ai-sayuri,"ebica AI Reception (""Sayuri"")",JP,JP,flat_plus_usage,JPY,27500,52500,341.25,90000,140000,202500,390000,Automated Reservation Plan (AI Reception incl.),false,,PRIVACY_MARK|APPI_JP,https://callagentbench.com/en/tools/ebica-ai-sayuri
+23,cloudtalk-ai,CloudTalk AI Voice Agents,EU_WEST,DE|AT|CH|ES|UK|FR|US,per_minute_tier,EUR,158,333,359.64,483,733,1083,2133,"Starter Seat + AI Receptionist 1,000m",false,enterprise_only,DSGVO_GDPR|AVV_DPA|EU_HOSTING|SOC2|HIPAA_BAA,https://callagentbench.com/en/tools/cloudtalk-ai
+24,ringcentral-ai-receptionist,RingCentral AI Receptionist (AIR),US,US|CA|UK|AU,per_minute_tier,USD,114,364,364,739,1239,1864,3739,AIR Add-on (RingEX),true,included,HIPAA_BAA|SOC2,https://callagentbench.com/en/tools/ringcentral-ai-receptionist
+25,slang-ai,Slang AI,US,US|CA|UK,flat_plus_usage,USD,399,399,399,399,399,399,399,Core (Flat Per Location),false,,SOC2,https://callagentbench.com/en/tools/slang-ai
+26,nextiva-xbert,Nextiva XBert AI Receptionist,US,US|CA,per_call_tier,USD,99,399,399,849,1449,2199,4449,XBert AI Answering (100 interactions),true,included,HIPAA_BAA|SOC2|DSGVO_GDPR,https://callagentbench.com/en/tools/nextiva-xbert
+27,sameday-ai,Sameday AI,US,US|CA,per_minute_tier,USD,449,561.5,561.5,899,1349,1889,3389,Launch (DFY),false,,,https://callagentbench.com/en/tools/sameday-ai
+28,smith-ai,Smith.ai,US,US|CA,per_call_tier,USD,212.5,615,615,1305,2225,3375,6825,AI Pro 150,true,,SOC2,https://callagentbench.com/en/tools/smith-ai
+29,ruby-receptionists,Ruby,US,US,per_minute_tier,USD,1225,3675,3675,7350,12250,18375,36750,50-Min Live Receptionist Benchmark,true,included,HIPAA_BAA,https://callagentbench.com/en/tools/ruby-receptionists

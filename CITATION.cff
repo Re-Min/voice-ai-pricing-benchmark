@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this benchmark dataset, charts, or blueprints in research, articles, or procurement decks, please cite it using the metadata below."
+type: dataset
+title: "CallAgentBench 2026 Commercial AI Voice Receptionist Pricing & Compliance Benchmark"
+version: "3.6.0"
+date-released: "2026-12-07"
+license: "CC-BY-4.0"
+url: "https://callagentbench.com/en/benchmark-2026"
+repository-code: "https://github.com/Re-Min/voice-ai-pricing-benchmark"
+authors:
+  - family-names: "Yang"
+    given-names: "Shuo"
+    affiliation: "CallAgentBench (PREPFLORA LTD)"
+  - name: "CallAgentBench Research Desk"
+keywords:
+  - voice-ai
+  - ai-receptionist
+  - pricing-benchmark
+  - open-data
+  - mcp-server
+  - hipaa
+  - gdpr
+  - eu-ai-act
+  - elevenagents
+  - n8n
+abstract: >-
+  Primary-source, reproducible 2026 pricing and regulatory compliance benchmark
+  auditing 44 commercial AI voice receptionists and developer voice stacks across
+  29 deterministic billing models, 4 currencies (USD, EUR, JPY, AUD), and 7 legal
+  frameworks (HIPAA BAA, GDPR Art. 28 AVV, EU AI Act Art. 50, German § 203 StGB,
+  EU Hosting, Japan APPI/ISMS, SOC 2 Type II), bundled with 6 MIT/CC-BY-4.0
+  production blueprints.
