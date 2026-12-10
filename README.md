@@ -123,6 +123,10 @@ Every artifact in [`./blueprints/`](./blueprints/) is zero-PII, syntax-verified,
 
 ## Live Zero-Auth MCP Server (`Streamable HTTP JSON-RPC`)
 
+- **Official MCP Registry ID**: `io.github.Re-Min/callagentbench-mcp` (see [`server.json`](./server.json))
+- **Endpoint**: `https://callagentbench.com/api/mcp` · **Auth**: None (read-only) · **Protocol**: Streamable HTTP (`2025-03-26` / `2025-06-18`)
+- **Exposed Tools**: `estimate_voice_ai_cost`, `compare_voice_ai_vendors`, `find_compliant_voice_ai`
+
 Query all 44 vendors, exact 29-model monthly bills, HIPAA BAA add-ons, and strict regional availability directly inside **Claude Desktop, Cursor, Windsurf, or any MCP `2025-06-18` client** with zero API key:
 
 ```json

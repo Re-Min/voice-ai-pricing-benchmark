@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Re-Min/callagentbench-mcp",
+  "title": "CallAgentBench Voice AI Pricing & Compliance",
+  "description": "Audited monthly cost, overage-trap, and HIPAA/GDPR compliance oracle across 44 AI voice platforms.",
+  "version": "1.2.0",
+  "websiteUrl": "https://callagentbench.com/en/mcp",
+  "repository": {
+    "url": "https://github.com/Re-Min/voice-ai-pricing-benchmark",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://callagentbench.com/logo.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://callagentbench.com/api/mcp"
+    }
+  ]
+}
