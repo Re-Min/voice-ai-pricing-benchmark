@@ -1,5 +1,7 @@
 # CallAgentBench — Open Voice AI Receptionist Pricing Benchmark & Production Blueprints (2026)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-re-min-voice-ai-pricing-benchmark-a47f013f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-re-min-voice-ai-pricing-benchmark-a47f013f)
+
 [![Dataset](https://img.shields.io/badge/Dataset-v3.6.0-16325B?style=flat-square)](https://callagentbench.com/en/benchmark-2026)
 [![Audited Vendors](https://img.shields.io/badge/Audited%20Vendors-44%20Platforms-0F6E4F?style=flat-square)](https://callagentbench.com/en/tools)
 [![Pricing Models](https://img.shields.io/badge/Live%20Pricing%20Models-29%20Formulas-173B6D?style=flat-square)](https://callagentbench.com/en/calculator)
